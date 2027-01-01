@@ -1,0 +1,7 @@
+jupyterlab
+pandas<3
+numpy==2.2.6
+matplotlib
+seaborn
+tensorflow==2.22.1
+scikit-learn
